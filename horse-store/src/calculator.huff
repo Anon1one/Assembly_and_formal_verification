@@ -1,0 +1,118 @@
+#define function add(uint256,uint256) view returns()
+#define function subtract(uint256,uint256) view returns()
+#define function multiply(uint256,uint256) view returns()
+#define function divide(uint256,uint256) view returns()
+
+#define constant FIRST_NUM = FREE_STORAGE_POINTER()
+#define constant SECOND_NUM = FREE_STORAGE_POINTER()
+
+#define macro MAIN() = takes(0) returns(0){
+    0x0
+    calldataload
+    0xe0
+    shr
+
+    dup1
+
+    __FUNC_SIG(add)
+    eq
+    addNums
+    jumpi
+
+    __FUNC_SIG(subtract)
+    eq
+    subNums
+    jumpi
+
+
+    __FUNC_SIG(multiply)
+    eq
+    mulNums
+    jumpi
+
+
+    __FUNC_SIG(divide)
+    eq
+    divNums
+    jumpi
+
+    0x0 0x0 revert
+
+    addNums:
+       ADD_NUMS()
+    subNums:
+       SUBTRACT_NUMS()
+    mulNums:
+       MULTIPLY_NUMS()
+    divNums:
+       DIVIDE_NUMS()
+
+}
+
+#define macro ADD_NUMS() = takes(0) returns(0){
+    0x04
+    calldataload
+    
+    0x24
+    calldataload
+
+    add
+
+    0x0
+    mstore
+
+    0x20 0x0 return
+    stop
+
+}
+
+#define macro SUBTRACT_NUMS() = takes(0) returns(0){
+    0x04
+    calldataload
+    
+    0x24
+    calldataload
+
+    sub
+
+    0x0
+    mstore
+
+    0x20 0x0 return
+    stop
+
+}
+
+#define macro MULTIPLY_NUMS() = takes(0) returns(0){
+    0x04
+    calldataload
+    
+    0x24
+    calldataload
+
+    mul
+
+    0x0
+    mstore
+
+    0x20 0x0 return
+    stop
+
+}
+
+#define macro DIVIDE_NUMS() = takes(0) returns(0){
+    0x04
+    calldataload
+    
+    0x24
+    calldataload
+
+    div
+
+    0x0
+    mstore
+
+    0x20 0x0 return
+    stop
+
+}

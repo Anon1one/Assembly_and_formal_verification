@@ -1,0 +1,22 @@
+HorseStoreHuffTest:testReadValue() (gas: 7628)
+HorseStoreHuffTest:testWriteValue(uint256) (runs: 256, μ: 27188, ~: 28665)
+
+HorseStoreHuffV2:testFeedingHorseUpdatesTimestamps() (gas: 107541)
+HorseStoreHuffV2:testFeedingMakesHappyHorse() (gas: 108872)
+HorseStoreHuffV2:testHorseIsHappyIfFedWithinPast24Hours(uint256,uint256) (runs: 256, μ: 39949, ~: 40070)
+HorseStoreHuffV2:testMintingHorseAssignsOwner(address) (runs: 256, μ: 85590, ~: 85620)
+HorseStoreHuffV2:testName() (gas: 10036)
+HorseStoreHuffV2:testNotFeedingMakesUnhappyHorse() (gas: 87976)
+
+HorseStoreSolcTest:testReadValue() (gas: 7888)
+HorseStoreSolcTest:testWriteValue(uint256) (runs: 256, μ: 27798, ~: 29275)
+
+HorseStoreSolidityV2:testFeedingHorseUpdatesTimestamps() (gas: 117815)
+HorseStoreSolidityV2:testFeedingMakesHappyHorse() (gas: 119827)
+HorseStoreSolidityV2:testHorseIsHappyIfFedWithinPast24Hours(uint256,uint256) (runs: 256, μ: 41620, ~: 41741)
+HorseStoreSolidityV2:testMintingHorseAssignsOwner(address) (runs: 256, μ: 95207, ~: 95227)
+HorseStoreSolidityV2:testName() (gas: 12976)
+HorseStoreSolidityV2:testNotFeedingMakesUnhappyHorse() (gas: 98491)
+
+HorseStoreYulTest:testReadValue() (gas: 7708)
+HorseStoreYulTest:testWriteValue(uint256) (runs: 256, μ: 27610, ~: 29087)
